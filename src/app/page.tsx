@@ -1,7 +1,6 @@
 'use client';
 
 import { motion } from 'motion/react';
-import Link from 'next/link';
 
 const asciiAvatar = `
     .---.
@@ -15,15 +14,15 @@ const asciiAvatar = `
 `;
 
 const neofetchData = [
-  { label: 'Host', value: 'Backend/AI Engineer' },
+  { label: 'Host', value: 'Full-Stack AI Engineer' },
   { label: 'Kernel', value: 'MS Computer Science, Florida State University (3.97 GPA)' },
   { label: 'Uptime', value: '5+ years in software engineering' },
-  { label: 'Resolution', value: 'Ships full products end-to-end, infra to release' },
+  { label: 'Resolution', value: 'Ships Python, TypeScript and React products from schema to production' },
 ];
 
 const interests = [
   { icon: '{ }', label: 'Full-Stack Dev', desc: 'Building end-to-end solutions' },
-  { icon: '> _', label: 'AI/ML', desc: 'RAG, RLHF, Computer Vision' },
+  { icon: '> _', label: 'AI/ML', desc: 'MCP servers, RAG, RLHF' },
   { icon: '$ $', label: 'Entrepreneurship', desc: 'From 0 to production' },
   { icon: '[ ]', label: 'Capture The Flag', desc: 'Breaking things legally' },
 ];
@@ -98,30 +97,44 @@ export default function Home() {
         <div className="terminal-window">
           <div className="p-6 text-text-secondary leading-relaxed">
             <p className="mb-4">
-              Software Engineer with deep expertise in building{' '}
-              <span className="text-matrix-green">enterprise-grade systems</span> and{' '}
-              <span className="text-matrix-green">multi-tenant SaaS platforms</span>.
+              Full-Stack AI Engineer who ships{' '}
+              <span className="text-matrix-green">Python, TypeScript and React</span> products from
+              schema to production, most recently{' '}
+              <span className="text-matrix-green">MCP servers</span> and{' '}
+              <span className="text-matrix-green">RAG pipelines</span> that let AI agents run business
+              workflows.
             </p>
             <p className="mb-4">
-              I&apos;ve served{' '}
-              <span className="text-matrix-cyan">Fortune 500 clients</span>, co-founded an e-commerce platform
-              handling <span className="text-matrix-cyan">1,000+ monthly orders</span>, and led teams building
-              logistics systems that processed <span className="text-matrix-cyan">35,000+ deliveries</span>.
+              Co-founded{' '}
+              <a
+                href="https://hintas.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-matrix-cyan hover:text-glow-subtle"
+              >
+                Hintas
+              </a>
+              , an AI orchestration platform that turns a company&apos;s REST APIs into AI agent tools,
+              shipped to <span className="text-matrix-cyan">two businesses</span> in private beta.
             </p>
             <p className="mb-4">
-              Currently co-founding{' '}
-              <span className="text-matrix-cyan">Hintas</span>, building a microservices
-              platform that maps a business&apos;s workflows so{' '}
-              <span className="text-matrix-green">AI agents</span> can drive its software
-              autonomously &mdash; running production MCP servers, RAG pipelines and
-              per-tenant infrastructure.
+              Before that, built systems serving{' '}
+              <span className="text-matrix-cyan">10+ Fortune 500 clients</span> at Turing, co-founded an
+              e-commerce platform handling <span className="text-matrix-cyan">1,000+ monthly orders</span>,
+              and was the founding engineer on a logistics SaaS that powered{' '}
+              <span className="text-matrix-cyan">35,000+ deliveries</span>.
             </p>
             <p>
               Also shipped{' '}
-              <Link href="https://collegetown.ai" className="text-matrix-cyan hover:text-glow-subtle">
+              <a
+                href="https://collegetown.ai"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-matrix-cyan hover:text-glow-subtle"
+              >
                 CollegeTown
-              </Link>
-              , an AI-powered social platform that grew to 3,000+ active users.
+              </a>
+              , an AI-powered social platform that grew to 3,000+ signups.
             </p>
           </div>
         </div>

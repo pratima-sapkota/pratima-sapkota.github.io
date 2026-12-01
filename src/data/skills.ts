@@ -46,6 +46,8 @@ export const skillCategories: SkillCategory[] = [
     icon: '< / >',
     skills: [
       { name: 'React', level: 80, category: 'frontend', years: 3 },
+      { name: 'Next.js', level: 80, category: 'frontend', years: 2 },
+      { name: 'Tailwind', level: 80, category: 'frontend', years: 2 },
       { name: 'Flutter', level: 85, category: 'frontend', years: 3 },
       { name: 'Bootstrap', level: 90, category: 'frontend', years: 5 },
     ],
@@ -55,6 +57,8 @@ export const skillCategories: SkillCategory[] = [
     icon: '[ ]',
     skills: [
       { name: 'PostgreSQL', level: 95, category: 'databases', years: 5 },
+      { name: 'pgvector', level: 85, category: 'databases', years: 2 },
+      { name: 'Row-Level Security', level: 80, category: 'databases', years: 1 },
       { name: 'MySQL', level: 85, category: 'databases', years: 4 },
       { name: 'BigQuery', level: 80, category: 'databases', years: 2 },
       { name: 'Firebase', level: 85, category: 'databases', years: 3 },
@@ -73,7 +77,7 @@ export const skillCategories: SkillCategory[] = [
       { name: 'Docker', level: 80, category: 'cloud', years: 3 },
       { name: 'Traefik', level: 75, category: 'cloud', years: 1 },
       { name: 'Vercel', level: 80, category: 'cloud', years: 2 },
-      { name: 'CI/CD', level: 85, category: 'cloud', years: 3 },
+      { name: 'GitHub Actions (CI/CD)', level: 85, category: 'cloud', years: 3 },
     ],
   },
   {
@@ -82,13 +86,13 @@ export const skillCategories: SkillCategory[] = [
     skills: [
       { name: 'RLHF', level: 85, category: 'ai_ml', years: 2 },
       { name: 'RAG', level: 90, category: 'ai_ml', years: 2 },
-      { name: 'MCP', level: 85, category: 'ai_ml', years: 1 },
+      { name: 'MCP Servers', level: 85, category: 'ai_ml', years: 1 },
       { name: 'Model Fine-Tuning', level: 80, category: 'ai_ml', years: 2 },
       { name: 'OpenCV', level: 80, category: 'ai_ml', years: 2 },
       { name: 'Keras/TensorFlow', level: 75, category: 'ai_ml', years: 2 },
       { name: 'YOLO', level: 75, category: 'ai_ml', years: 1 },
       { name: 'Prompt Engineering', level: 85, category: 'ai_ml', years: 2 },
-      { name: 'Vector Embeddings', level: 85, category: 'ai_ml', years: 2 },
+      { name: 'Vector Embeddings (OpenAI, Voyage)', level: 85, category: 'ai_ml', years: 2 },
     ],
   },
   {
