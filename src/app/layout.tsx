@@ -6,20 +6,20 @@ import { MatrixRain } from '@/components/effects/MatrixRain';
 import { Scanlines } from '@/components/effects/Scanlines';
 
 export const metadata: Metadata = {
-  title: 'Pratima Sapkota | Software Engineer',
-  description: 'Software Engineer, Security Enthusiast, and Entrepreneur. Building scalable systems by day, hunting flags by night.',
-  keywords: ['software engineer', 'full-stack developer', 'CTF', 'security', 'React', 'Python', 'AI/ML'],
+  title: 'Pratima Sapkota | Full-Stack AI Engineer',
+  description: 'Full-Stack AI Engineer who ships Python, TypeScript and React products from schema to production, most recently MCP servers and RAG pipelines that let AI agents run business workflows.',
+  keywords: ['full-stack AI engineer', 'software engineer', 'MCP', 'RAG', 'Python', 'TypeScript', 'React', 'Next.js', 'CTF'],
   authors: [{ name: 'Pratima Sapkota' }],
   openGraph: {
-    title: 'Pratima Sapkota | Software Engineer',
-    description: 'Software Engineer, Security Enthusiast, and Entrepreneur',
+    title: 'Pratima Sapkota | Full-Stack AI Engineer',
+    description: 'Full-Stack AI Engineer building MCP servers and RAG pipelines',
     type: 'website',
     locale: 'en_US',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Pratima Sapkota | Software Engineer',
-    description: 'Software Engineer, Security Enthusiast, and Entrepreneur',
+    title: 'Pratima Sapkota | Full-Stack AI Engineer',
+    description: 'Full-Stack AI Engineer building MCP servers and RAG pipelines',
   },
 };
 

@@ -115,16 +115,22 @@ export default function ExperiencePage() {
                           ))}
                         </div>
 
-                        {/* Link */}
-                        {exp.link && (
-                          <a
-                            href={exp.link}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="inline-block mt-4 text-text-secondary hover:text-text-primary text-sm"
-                          >
-                            {'>'} {exp.link}
-                          </a>
+                        {/* Links */}
+                        {(exp.link || exp.github) && (
+                          <div className="flex flex-col gap-1 mt-4">
+                            {[exp.link, exp.github].filter(Boolean).map((url) => (
+                              <a
+                                key={url}
+                                href={url}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                onClick={(e) => e.stopPropagation()}
+                                className="text-text-secondary hover:text-text-primary text-sm break-all"
+                              >
+                                {'>'} {url}
+                              </a>
+                            ))}
+                          </div>
                         )}
                       </motion.div>
                     )}
