@@ -17,6 +17,11 @@
       "matchUpdateTypes": ["major"],
       "groupName": "all major dependencies",
       "groupSlug": "all-major"
+    },
+    {
+      "description": "typescript-eslint (via eslint-config-next) supports TypeScript <6.1.0 only",
+      "matchPackageNames": ["typescript"],
+      "allowedVersions": "<6.1.0"
     }
   ],
   "prConcurrentLimit": 3,
